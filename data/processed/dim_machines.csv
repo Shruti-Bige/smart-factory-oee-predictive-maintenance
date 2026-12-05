@@ -1,0 +1,13 @@
+machine_id,production_line,quality_tier,machine_model,install_year,hourly_output_val_eur,avg_repair_cost_eur
+MCH-A01,Line_A_Bovisa,L,DMG Mori CMX 600,2019,320.0,1450.0
+MCH-A02,Line_A_Bovisa,L,DMG Mori CMX 600,2019,320.0,1450.0
+MCH-A03,Line_A_Bovisa,L,Haas VF-2,2018,290.0,1200.0
+MCH-A04,Line_A_Bovisa,L,Haas VF-2,2020,310.0,1250.0
+MCH-B01,Line_B_Bovisa,M,Mazak VCN-530C,2020,480.0,2100.0
+MCH-B02,Line_B_Bovisa,M,Mazak VCN-530C,2021,500.0,2100.0
+MCH-B03,Line_B_Bovisa,M,Okuma GENOS M560,2019,460.0,1950.0
+MCH-B04,Line_B_Bovisa,M,Okuma GENOS M560,2022,520.0,2200.0
+MCH-C01,Line_C_Lecco,H,Hermle C 42 U,2021,850.0,3800.0
+MCH-C02,Line_C_Lecco,H,Hermle C 42 U,2022,880.0,3950.0
+MCH-C03,Line_C_Lecco,H,Makino D500,2020,810.0,3600.0
+MCH-C04,Line_C_Lecco,H,Makino D500,2023,920.0,4100.0

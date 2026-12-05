@@ -1,0 +1,4 @@
+shift_id,shift_name,supervisor,planned_production_mins,labor_cost_multiplier
+1,Morning (06:00-14:00),Marco Rossi,450,1.0
+2,Afternoon (14:00-22:00),Elena Bianchi,450,1.15
+3,Night (22:00-06:00),Luca Colombo,420,1.35

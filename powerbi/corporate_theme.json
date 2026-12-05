@@ -1,0 +1,16 @@
+{
+  "name": "Smart Factory Control Tower",
+  "dataColors": ["#1479C9", "#00A6A6", "#FFB000", "#EF4444", "#062B4F", "#142D4E"],
+  "background": "#EAF3FC",
+  "foreground": "#142D4E",
+  "tableAccent": "#062B4F",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#D0E2F5" } }, "radius": 6 }],
+        "title": [{ "fontColor": { "solid": { "color": "#142D4E" } }, "bold": true }]
+      }
+    }
+  }
+}

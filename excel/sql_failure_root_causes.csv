@@ -1,0 +1,4 @@
+production_line,heat_dissipation_failures,tool_wear_failures,overstrain_failures,power_failures,random_failures,total_failures
+Line_A_Bovisa,76,25,87,59,13,235
+Line_B_Bovisa,31,14,9,31,2,83
+Line_C_Lecco,8,7,2,5,4,21
