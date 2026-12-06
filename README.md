@@ -25,10 +25,10 @@ Manufacturing operations relying on **Reactive Maintenance** suffer severe unpla
 ## 📊 Dashboard & Financial Model Previews
 
 ### Power BI Executive Control Tower
-![Power BI Dashboard](assets/powerbi_dashboard.png)
+![Power BI Dashboard](powerbi_dashboard.png)
 
 ### Excel Maintenance Cost-Benefit ROI Model
-![Excel ROI Model](assets/excel_roi_preview.png)
+![Excel ROI Model](excel_roi_preview.png)
 
 ---
 
